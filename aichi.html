@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="aichi.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+    
+        <header>
+            <h1>愛知運送</h1>
+        </header>
+        <div class="hero">
+            <h2>安全に、迅速に、確実にお届けします。</h2>
+            <p>愛知県全域対応・ルート配送専門</p>
+        </div>
+        <div class="services">
+            <h2>サービス</h2>
+            <div class="service1">
+                <h3>ルート配送</h3>
+                <p>¥15,000/日（1個¥130円）</p>
+            </div>
+            <div class="service2">
+                <h3>スポット配送</h3>
+                <p>お気軽にご相談ください</p>
+            </div>
+            <div class="service3">
+                <h3>対応エリア</h3>
+                <p>愛知県全域</p>
+            </div>
+        </div>
+        <div class="customers">
+            <h2>お客様の声</h2>
+            <div class="customer1">
+                <img src="" alt="お客様">
+                <p>「迅速な対応で助かりました」- 製造業A社</p>
+            </div>
+            <div class = "customer2">
+                <img src="" alt="お客様">
+                <p>「丁寧な配送で信頼できます」- 小売業B社</p>
+            </div>
+        </div>        
+        <div class="contact">
+            <button onclick="contact()">お問い合せ</button>
+        </div>
+        <script>
+            function contact() {
+                const result = confirm("お問い合せしますか？");
+                if(result) {
+                    alert("ありがとうございます！担当者よりご連絡いたします。");
+                } else {
+                    alert("キャンセルしました");
+                }
+            }
+        </script>
+    </div>
+
+</body>
+</html>  
+
