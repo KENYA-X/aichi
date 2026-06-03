@@ -13,18 +13,18 @@ body {
 
 header {
     background-color: #0096c7;
-    color:white;
-    padding:20px;
+    color: white;
+    padding: 20px;
 }
 
 .hero {
-    background-color:  #e0f7fa;
+    background-color: #e0f7fa;
     color: #006064;
     padding: 60px;
     font-family: sans-serif;
 }
 
-.services { 
+.services {
     padding: 40px;
 }
 
@@ -49,15 +49,35 @@ header {
 
 .customers h2 {
     color: #0096c7;
+    margin-bottom: 20px;
 }
 
+/* 蜀咏悄縺ｨ繧ｳ繝｡繝ｳ繝医ｒ讓ｪ荳ｦ縺ｳ繝ｻ繧ｫ繝ｼ繝峨�邵ｦ縺ｫ2莉ｶ */
 .customer1, .customer2 {
     background-color: #e0f7fa;
     padding: 20px;
-    margin: 10px;
+    margin: 10px auto;
     border-radius: 10px;
-    display: inline-block;
-    width: 40%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 600px;
+    text-align: left;
+}
+
+/* 2莉ｶ逶ｮ縺ｯ蜀咏悄繧貞承蛛ｴ縺ｫ */
+.customer2 {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+.customer1 img, .customer2 img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #b2ebf2;
+    flex-shrink: 0;
+    object-fit: cover;
 }
 
 .contact {
@@ -69,7 +89,47 @@ button {
     color: white;
     padding: 12px 40px;
     border-radius: 25px;
-    border :none;
+    border: none;
     cursor: pointer;
     font-size: 16px;
+}
+
+/* 繝ｬ繧ｹ繝昴Φ繧ｷ繝門ｯｾ蠢懶ｼ医せ繝槭��� */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .hero {
+        padding: 30px 15px;
+    }
+
+    .services {
+        padding: 20px 10px;
+    }
+
+    .service1, .service2, .service3 {
+        display: block;
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .customers {
+        padding: 20px 10px;
+    }
+
+    .customer1, .customer2 {
+        flex-direction: column;
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .contact {
+        padding: 20px;
+    }
+
+    button {
+        width: 80%;
+        font-size: 14px;
+    }
 }
